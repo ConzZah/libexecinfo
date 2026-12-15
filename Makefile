@@ -55,7 +55,7 @@ install: libexecinfo.a libexecinfo.so.1
 	install -m 755 libexecinfo.a    $(DESTDIR)$(LIBDIR)
 	install -m 755 libexecinfo.so.1 $(DESTDIR)$(LIBDIR)
 	
-	ln -s /usr/lib/libexecinfo.so.1 $(DESTDIR)$(LIBDIR)/libexecinfo.so
+	ln -fs /usr/lib/libexecinfo.so.1 $(DESTDIR)$(LIBDIR)/libexecinfo.so
 clean:
 	rm -rf *.o *.So *.a *.so *.so.1
 

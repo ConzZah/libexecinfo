@@ -17,5 +17,11 @@ git clone "https://github.com/conzzah/libexecinfo"
 cd "libexecinfo" || exit 1
 }
 
-make && $doso make install || exit 1
+[ -f "stacktraverse.c" ] && \
+[ -f "stacktraverse.h" ] && \
+[ -f "execinfo.c" ] && \
+[ -f "execinfo.h" ] && \
+[ -f "Makefile" ] && \
+[ -f "gen.py" ] && \
+make clean && make all && $doso make install || exit 1
 exit 0
